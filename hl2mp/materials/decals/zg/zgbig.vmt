@@ -1,0 +1,6 @@
+"lightmappedgeneric" {
+    "$basetexture" "decals\zg\zgbig"
+	"$decal" 1
+	"$decalscale" 0.5
+	"$translucent" 1
+}

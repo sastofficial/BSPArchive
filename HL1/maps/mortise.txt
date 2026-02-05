@@ -1,0 +1,26 @@
+Title     : mortise
+            a Half-Life deathmatch map
+Filenames : maps/mortise.bsp
+            maps/mortise.txt
+            maps/mortise.res
+            sound/ambience/torn_water2.wav
+Date      : 4 April 2019
+Author    : ribcage (dragoslt@yahoo.com)
+Players   : ~12?
+Other maps: neverending - a collaboration with Trempler
+
+  
+To install this map put all files into their according folders in your Half-Life directory as listed above. Your Half-Life directory may be similar to this on Windows:
+C:\Program Files\Steam\steamapps\common\Half-Life\valve
+C:\Sierra\Half-Life\valve
+
+On Linux:
+/home/yourname/.local/share/Steam/steamapps/common/Half-Life/valve
+
+
+Styled as an abstract warehouse and waste drainage location. This map contains interiors and open outside areas, however w_poly hardly reaches 1000 so you should be able to happily play this on your ancient 1998 computer. Should suit players who like to wildly hop around as well as those who enjoy camping. Tools used: J.A.C.K., VHLT 34 compilers, Map2Curve by ToTac (http://gibshooter.com). Thanks to rufee for a HL server at quakeroach.net:27019 where this map can be played.
+
+  
+
+
+
