@@ -1,0 +1,5 @@
+"LightmappedGeneric"
+{
+	"$basetexture" "mr_mapping_stream/beast"
+	"$translucent" 1
+}

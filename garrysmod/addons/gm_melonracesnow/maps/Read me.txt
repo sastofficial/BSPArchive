@@ -1,0 +1,8 @@
+Map by darkscale - darkscaleweb@hotmail.fr
+
+Thx to people who have test the map.
+
+Extract the .bsp in C:/Program Files/Valve/Steam/SteamApps/SourceMods/gmod9/maps
+
+--------------------------------------
+Garry's Mod - http://gmod.garry.tv/
